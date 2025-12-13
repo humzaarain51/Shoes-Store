@@ -1,74 +1,150 @@
-# Shoes-Store
-Built with Next.js 15.2.4 and TypeScript, it features an accessible, responsive UI powered by Shadcn/ui and styled using Tailwind CSS. React Hook Form/Zod ensures robust form handling, complemented by Recharts for potential analytics and next-themes for dark mode support.
+# 👟 Shoes Store — Modern E-Commerce Platform
 
-# Project-Shoes-Store-HN
+**Shoes Store** is a high-performance, modern e-commerce web application built with **Next.js 15.2.4** and **TypeScript**, designed to deliver a fast, accessible, and visually polished shopping experience.
 
-A high-performance, modern e-commerce platform for a shoes store, built to provide a fast and accessible shopping experience.
+The project demonstrates real-world frontend architecture, scalable UI components, robust form handling, and modern theming — making it suitable for production-ready e-commerce solutions.
 
-## 🌟 Features
+---
 
-* **Modern Storefront:** Built with **Next.js 15.2.4** and the App Router for optimal performance and SEO.
-* **Accessible UI:** Components are based on **Shadcn/ui** and **Radix UI** primitives, ensuring high accessibility standards.
-* **Responsive Design:** Utilizes **Tailwind CSS** for a utility-first approach that ensures the layout looks great on any device.
-* **Product Listings:** Supports dynamic routing for detailed product pages.
-* **Form Validation:** Robust user input handling for checkout and sign-up/login using **React Hook Form** and **Zod**.
-* **Theming:** Integrated Dark Mode support via `next-themes`.
-* **Analytics Ready:** Includes **Recharts** for potential integration with a sales dashboard or admin panel.
+## 🌐 Project Overview
 
-## ⚙️ Installation and Setup
+This application represents a complete frontend foundation for a shoes e-commerce store.  
+It focuses on:
+
+- Performance and SEO
+- Accessibility-first UI components
+- Clean, responsive design
+- Scalable and maintainable codebase
+
+The project is ideal as a base for integrating payment gateways, backend APIs, and admin dashboards.
+
+---
+
+## ✨ Key Features
+
+- ⚡ **High-Performance Storefront**
+  - Built with **Next.js App Router**
+  - Optimized routing and SEO-friendly architecture
+
+- ♿ **Accessible UI Components**
+  - Powered by **Shadcn/ui** and **Radix UI**
+  - Keyboard-friendly and screen-reader ready components
+
+- 📱 **Fully Responsive Design**
+  - Styled with **Tailwind CSS**
+  - Works seamlessly across desktop, tablet, and mobile devices
+
+- 🛍️ **Product Listings & Routing**
+  - Dynamic product pages using Next.js routing
+  - Clean product layout ready for backend data
+
+- 📝 **Robust Form Handling**
+  - Checkout and authentication forms built using:
+    - **React Hook Form**
+    - **Zod** for schema-based validation
+
+- 🌗 **Dark Mode Support**
+  - Integrated using **next-themes**
+  - Smooth theme switching experience
+
+- 📊 **Analytics Ready**
+  - **Recharts** included for future sales dashboards and admin analytics
+
+---
+
+## 🧰 Tech Stack
+
+| Category | Tools & Technologies |
+|--------|----------------------|
+| **Framework** | Next.js 15.2.4, React, TypeScript |
+| **UI & Accessibility** | Shadcn/ui, Radix UI |
+| **Styling** | Tailwind CSS, class-variance-authority |
+| **Forms & Validation** | React Hook Form, Zod |
+| **Charts & Analytics** | Recharts |
+| **Icons** | Lucide React |
+| **Theming** | next-themes |
+| **Version Control** | Git & GitHub |
+
+---
+
+## 🗂️ Project Structure
+
+project-shoes-store-hn/
+│
+├── app/ # App Router pages
+├── components/ # Reusable UI components
+├── lib/ # Utilities and helpers
+├── public/ # Static assets
+├── styles/ # Global styles
+└── config files # Next.js, Tailwind, TypeScript configs
+
+yaml
+Copy code
+
+---
+
+## ⚙️ Installation & Local Setup
 
 ### Prerequisites
-
-* Node.js (LTS version recommended)
-* npm or yarn
+- Node.js (LTS recommended)
+- npm or yarn
 
 ### Steps
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/your-username/project-shoes-store-hn.git](https://github.com/your-username/project-shoes-store-hn.git)
-    cd project-shoes-store-hn
-    ```
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/project-shoes-store-hn.git
+Navigate to the project folder:
 
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    # or
-    yarn install
-    ```
+bash
+Copy code
+cd project-shoes-store-hn
+Install dependencies:
 
-3.  **Run the development server:**
-    ```bash
-    npm run dev
-    # or
-    yarn dev
-    ```
-    The application will be available at [http://localhost:3000](http://localhost:3000).
+bash
+Copy code
+npm install
+# or
+yarn install
+Start the development server:
 
-## 📦 Core Dependencies
+bash
+Copy code
+npm run dev
+# or
+yarn dev
+Open in browser:
 
-This project is configured with a comprehensive UI and development stack:
+arduino
+Copy code
+http://localhost:3000
+⚙️ Configuration Highlights
+Config File	Description
+components.json	UI component alias: @/components/ui
+tailwind.config.ts	Dark mode enabled via class
+next.config.mjs	ESLint & TypeScript ignored during builds
 
-| Area | Package(s) | Role |
-| :--- | :--- | :--- |
-| **Framework** | `next`, `react`, `react-dom` | Core React framework. |
-| **UI/Accessibility**| `@radix-ui/*`, `vaul` | Headless, accessible components. |
-| **Styling** | `tailwindcss`, `class-variance-authority` | Utility-first styling. |
-| **Forms/Validation**| `react-hook-form`, `zod` | Efficient form management and schema validation. |
-| **Data/Chart** | `recharts` | Used for data visualization (e.g., sales trends). |
-| **Icons** | `lucide-react` | Modern, consistent icon set. |
+🚀 Future Enhancements
+Backend integration (Node.js / Firebase / Supabase)
 
-## 📐 Configuration Details
+Payment gateway integration (Stripe)
 
-Your project is set up with specific configuration for component loading:
+Admin dashboard for products & orders
 
-| Config File | Setting | Value |
-| :--- | :--- | :--- |
-| `components.json` | Component Alias | `@/components/ui` |
-| `components.json` | Utility Alias | `@/lib/utils` |
-| `tailwind.config.ts` | Dark Mode | `class` |
-| `next.config.mjs` | ESLint/TypeScript | Ignored during builds |
+User authentication & order history
 
-## 📄 License
+Wishlist & cart persistence
 
-This project is licensed under the [LICENSE NAME HERE] License - see the `LICENSE` file for details.
+👨‍💻 Developer
+Muhammad Humza
+Frontend Developer | Next.js • React • TypeScript
+
+🔗 Portfolio: https://v0-portfolio-website-build-omega-six.vercel.app/
+🔗 GitHub: https://github.com/humzaarain51
+🔗 Freelancer: https://www.freelancer.com/u/humzaa5
+🔗 LinkedIn: https://www.linkedin.com/in/humza-arain-bbbba2252/
+
+📬 Contact
+If you are looking to build a modern e-commerce website or need a frontend developer for your project, feel free to reach out.
+
+Open to freelance and remote frontend development opportunities.
